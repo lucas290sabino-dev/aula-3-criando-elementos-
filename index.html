@@ -4,10 +4,34 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./index.html">
+    <link  rel="stylesheet" href="./style.css">
     <script src="./main.js" defer></script>
     <title>Produtos</title>
 </head>
-<body>
-    
+<body id="body">
+    <div id="container">
+        <input  id="nome-produto"  type="text" placeholder="Digite o nome do produto">
+        <input id="qtd-produto" type="text" placeholder="Digitea quantidade do produto">
+        <input id="preco-produto" type="text" placeholder="Digite o preco do produto">
+        <button id="cadastrar">Cadastrar</button>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>Código</th>
+                <th>Produto</th>
+                <th>Qtd</th>
+                <th>Preço</th>
+            </tr>
+        </thead>
+        <tbody id="tabela">
+            <tr>
+                <td>128</td>
+                <td>Mouse</td>
+                <td>50</td>
+                <td>98,99</td>
+            </tr>
+        </tbody>
+    </table>
 </body>
 </html>
